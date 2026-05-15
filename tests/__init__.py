@@ -1,0 +1,3 @@
+"""
+Agubot test suite
+"""
